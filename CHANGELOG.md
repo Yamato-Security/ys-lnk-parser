@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (Unreleased)
+## 1.0.0 - 2026-12-16
 
 ### Fixed
 - Decode Control Panel task property views (`0x23018b33`) so their display names survive in
